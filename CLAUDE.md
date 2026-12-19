@@ -1,0 +1,1 @@
+Read [AGENTS.md](AGENTS.md) and [the mobile-rea skill](skills/mobile-rea/SKILL.md) when working with APKs, IPAs or real phones. Use the same private case directory and evidence format across sessions. The portable CLI works independently of MCP.

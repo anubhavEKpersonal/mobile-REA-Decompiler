@@ -1,0 +1,41 @@
+# scope	id	question
+both	identity	Which package ID, distribution, build, ABI, signing identity, locale, installed version and update channel are actually under test?
+both	stack	Which UI, runtime, persistence, transport, media, ML and SDK dependencies are bundled, initialized, called and observed? Which versions have evidence?
+android	splits	Which base, density, language, ABI and feature splits exist? Match signers and required splits to the test device. Identify missing dynamic delivery.
+android	components	Map application initialization, activities, aliases, services, providers, receivers, workers, intents, links, widgets, backups and permission gates.
+android	dex	Reconcile each DEX definition inventory with JADX output, fallbacks, exceptions, synthetic bridges, coroutine states, resources and unresolved bodies.
+android	jni	Resolve managed native declarations through library load, registration, ABI, implementation, callbacks and UI delivery. Record unmatched edges.
+ios	bundles	Map application, App Clips, watch targets, frameworks, plug-ins, extensions, shared groups, URL types, signing, entitlements and privacy declarations.
+ios	images	Which Mach-O slices are readable? Account for UUIDs, protected ranges, symbols, starts, function holes, stubs and unresolved indirect calls.
+ios	dispatch	Resolve Swift tasks, protocols, witness tables, closures, Objective-C selectors and delegates through concrete receivers and state changes.
+ios	extensions	Trace background transfers, notification service/content, widgets, Live Activities, intents and other extensions into the host. Include end policies.
+both	native	For each native image record address convention, discovered starts, recovered bodies, failed ranges, reviewed functions, callers and unresolved edges.
+both	hybrid	Trace shipped JS, Hermes, Flutter, WebView, Unity, embedded scripts and remote updates through the native bridge. Identify runtime-only behavior.
+both	launch	Map install, upgrade, launch, boot, foreground, background, force-stop or termination, memory pressure and state restoration.
+both	identity-state	Walk guest, registration, consent, age/role, onboarding, login, expired session, account switches, logout and deletion UI. Check persistence scope.
+both	navigation	Reconcile every discovered screen and route with entry conditions, link handling, back stack, alternate tabs, cancellation and visible outcomes.
+both	core	Follow each primary job from entry through durable completion, duplicate submit, cancellation and recovery. Add app-specific checks for each distinct flow.
+both	content	How are search, recommendations, ranking, pagination, detail, playback, editing, uploads, progress and content versions handled?
+both	storage	Map files, preferences, databases, migrations, quotas, atomic publish, backup, purge, reconciliation and per-account isolation.
+both	prefetch	Trace prediction inputs, trigger touchpoints, priorities, budgets, Wi-Fi versus metered and constrained data, background eligibility and eviction.
+both	offline	Verify first use of unseen cached content, cache miss, corrupt or stale content, captive network, relaunch, prolonged disconnection and visible fallback.
+both	sync	Trace optimistic state, persistence, dependency ordering, retry, lost acknowledgement, duplicate, partial rejection, conflict, account change and refresh ordering.
+both	time	Find clock source, time zone, local day boundaries, DST, travel, expiry, calendar boundaries, cooldown math, repair and timer cancellation.
+both	progress	Where relevant trace goals, progress, balances, streaks, grace, freezes, reward claims, milestones and resets. Distinguish pending and committed.
+both	prompts	For every modal, banner, tooltip, paywall, error and return screen capture trigger, exclusion, precedence, impression write, actions and repeat rules.
+both	notifications	Split local reminders from push. Trace registration, opt-in, channels, scheduling, suppression, quiet hours, delivery, presentation, action and cancellation.
+both	reengagement	Separate inactivity, campaign selection, reactivation, return prompts and cooldowns. What timing is client-owned and what needs a server rule?
+both	background	Trace task creation, lifecycle limits, network and power constraints, retries, reboot, timeouts, cancellation, foreground fallback and stale UI.
+both	permissions	For each hardware or OS integration compare permitted, declined, restricted, revoked and settings-return behavior.
+both	commerce	Trace offers, trials, receipts, restore, family state, entitlement refresh, grace, expiration and refunds using sanctioned sandbox fixtures.
+both	social	Map invitations, sharing, contacts consent, groups, messaging, reports, block and privacy. Avoid sending real messages.
+both	media	Map audio, video, camera, speech, local model, streaming and remote inference. Measure first result, interrupt, resume, fallback and cleanup.
+both	flags	Trace flag declaration, defaults, fetch, assignment, cache, expiry, audience, experiments, stale/offline values and kill switches.
+both	telemetry	Trace event creation, consent gate, queued delivery, crash reports, batching, retries, drop conditions and redaction. Distinguish SDK presence from use.
+both	contracts	Connect UI and jobs to client operation, request and response types, validation, transport, retry, fallback and local write. Distinguish declared and observed.
+both	inbound	Map links, intents, push payload types, polling, stream and socket subscriptions, reconnect, ordering, deduplication and inbound routing.
+both	backend	With owner evidence trace handler, deployment, config, transaction, job, outbox, notification, webhook delivery, receiver acknowledgement and reconciliation.
+both	quality	Review accessibility, light and dark, text size, locale, RTL, slow devices, loading, empty, denied, stale, error and recovery states.
+both	device	Reconcile real-device screen graph and screenshots with static coverage, build identity, fresh and warm state, app restart, cross-device and repeat runs.
+both	performance	Measure cold and warm launch, ready-to-interact, latency, frames, storage growth, bandwidth and battery impacts with build and sample counts.
+both	parity	Compare corresponding journeys on both platforms or builds. Explain mismatched evidence, experiment/config differences and still-open tests.

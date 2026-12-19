@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mobile REA"
+  short_description: "Trace Android and iOS features with verifiable evidence"
+  default_prompt: "Use $mobile-rea to study my mobile builds, cross-check behavior on approved devices, and write one evidence-linked report."

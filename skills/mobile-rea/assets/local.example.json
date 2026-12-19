@@ -1,0 +1,8 @@
+{
+  "tools": {
+    "adb": "~/Library/Android/sdk/platform-tools/adb",
+    "maestro": "~/.local/toolchains/maestro/bin/maestro"
+  },
+  "android": {"serial": "", "app": ""},
+  "ios": {"udid": "", "app": "", "team": "", "wda_bundle": "", "appium_port": 4723, "wda_port": 8100}
+}

@@ -1,0 +1,7 @@
+[
+  {"assert": {"android": "org.example.notes:id/list_title", "ios": "Notes list"}},
+  {"tap": {"android": "org.example.notes:id/new_note", "ios": "New note"}},
+  {"assert": {"android": "org.example.notes:id/editor", "ios": "Note editor"}},
+  {"tap": {"android": "org.example.notes:id/cancel", "ios": "Cancel"}},
+  {"assert": {"android": "org.example.notes:id/list_title", "ios": "Notes list"}}
+]

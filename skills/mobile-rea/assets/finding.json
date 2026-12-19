@@ -1,0 +1,24 @@
+{
+  "check": "android.sync",
+  "priority": true,
+  "status": "partial",
+  "summary": "The synthetic case contains a retry and one recorded commit. End-to-end settlement is unresolved.",
+  "claims": [
+    {
+      "kind": "device",
+      "text": "The fixture records two client sends for t1, six seconds apart.",
+      "refs": [{"file": "evidence/sample.jsonl", "at": "L2-L5"}]
+    },
+    {
+      "kind": "server",
+      "text": "The sample records a commit followed by a duplicate decision and webhook dispatch. It contains no receiver acknowledgement.",
+      "refs": [{"file": "evidence/sample.jsonl", "at": "L3-L7"}]
+    },
+    {
+      "kind": "proposal",
+      "text": "For our own service test response loss after commit and reconcile the receiver in staging.",
+      "refs": [{"file": "evidence/timeline-sample.json", "at": "traces.t1.flags"}]
+    }
+  ],
+  "next": "Obtain an authorized receiver trace and a transaction ledger for this controlled case."
+}

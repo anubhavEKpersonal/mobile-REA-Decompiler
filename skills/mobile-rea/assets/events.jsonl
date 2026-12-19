@@ -1,0 +1,7 @@
+{"at":"2026-01-01T10:00:00Z","trace":"t1","source":"android","event":"queued"}
+{"at":"2026-01-01T10:02:00Z","trace":"t1","source":"android","event":"send"}
+{"at":"2026-01-01T10:02:01Z","trace":"t1","source":"server","event":"accepted"}
+{"at":"2026-01-01T10:02:02Z","trace":"t1","source":"storage","event":"commit"}
+{"at":"2026-01-01T10:02:06Z","trace":"t1","source":"android","event":"send"}
+{"at":"2026-01-01T10:02:07Z","trace":"t1","source":"server","event":"duplicate"}
+{"at":"2026-01-01T10:02:08Z","trace":"t1","source":"worker","event":"webhook-send"}
